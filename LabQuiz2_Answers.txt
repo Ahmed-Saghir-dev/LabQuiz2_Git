@@ -1,0 +1,38 @@
+Question 1
+
+a) git init
+b) git add .
+c) git commit -m "Initial verification artifacts"
+d) git push origin main
+
+--------------------------------
+
+Question 2
+
+a) git clone <repository URL>
+b) git status
+c) git log
+
+--------------------------------
+
+Question 3
+
+Requirement 1 Issue:
+Problem: Ambiguity / Non-verifiable
+
+Example GitHub Issue Title:
+REQ-1: System response time not specified
+
+Description:
+The requirement "system should respond quickly" is unclear because response time is not defined.
+
+-----------------------------
+
+Requirement 2 Issue:
+Problem: Ambiguity
+
+Example GitHub Issue Title:
+REQ-2: Maximum concurrent users not defined
+
+Description:
+The requirement says system should support many users but does not specify the exact number.
